@@ -4,6 +4,14 @@ This optional Magento module lets KramKit Checkout use the hosted payment method
 
 The adapter checks local Magento configuration and prepares a fresh redirect reference for each placement attempt. It adds no storefront JavaScript, customer fields, or remote requests.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-multisafepay:0.1.0-rc.1'
+```
+
 ## Requirements and installation
 
 Use Magento 2.4.7 or later within the 2.4 release line, PHP 8.2 or later within the 8.x release line, and KramKit Checkout 0.6.2 or a later 0.6 release. The supported MultiSafepay package line is 4.4.2 through 4.4.x. The contract was checked against official meta-package 4.4.2, ConnectCore 3.21.2 and ConnectFrontend 3.2.2. Follow the [official MultiSafepay installation and configuration guide](https://docs.multisafepay.com/docs/magento-2).
